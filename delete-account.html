@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How to delete your Invoice Pulse account and associated data.">
+  <title>Delete your account — Invoice Pulse</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/png" sizes="48x48" href="favicon.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta name="theme-color" content="#0b172a">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@700,600,500,800&display=swap">
+  <link rel="stylesheet" href="css/invoice-pulse.css">
+</head>
+<body>
+
+<nav class="site-nav" aria-label="Primary">
+  <a href="index.html" class="logo">Invoice <span>Pulse</span></a>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="delete-account.html">Delete account</a>
+    <a href="index.html#download" class="nav-cta">Get the app</a>
+  </div>
+</nav>
+
+<div class="page-wrap">
+  <main class="legal-main">
+    <article class="legal-card">
+      <h1>How to delete your account</h1>
+
+      <p>
+        You can request deletion of your <strong>Invoice Pulse</strong> account and the personal data associated with it.
+        This page explains what happens and how to contact us.
+      </p>
+
+      <div class="callout" role="note">
+        <strong>Subscriptions</strong>
+        Deleting your account does not automatically refund purchases. Active Google Play subscriptions are managed in the
+        Google Play Store (Payments &amp; subscriptions). Cancel there if you no longer want to be charged.
+      </div>
+
+      <h2>What deletion covers</h2>
+      <p>When we process a valid deletion request, we aim to remove or anonymize:</p>
+      <ul>
+        <li>Your authentication profile tied to the App (for example, your Firebase Auth account used with Invoice Pulse);</li>
+        <li>Cloud-stored data linked to your user ID, such as profile fields, team membership rows, and business or invoice
+          records that are stored under your account in our backend;</li>
+        <li>Other App-specific records that identify you, where technically and legally feasible.</li>
+      </ul>
+      <p>
+        Some information may be retained for a limited period where required for security, fraud prevention, legal compliance,
+        or backup cycles. Aggregated or fully anonymized data that cannot identify you may be retained.
+      </p>
+
+      <h2>How to request deletion</h2>
+      <ol>
+        <li>
+          Send an email to <a href="mailto:info@aurexdigital.in"><strong>info@aurexdigital.in</strong></a>
+          (Aurex Digital)—that is the primary channel for account and data-deletion requests. You may also use the
+          developer contact on our <strong>Google Play</strong> listing for Invoice Pulse.
+        </li>
+        <li>
+          Use a subject line such as: <span class="mono">Invoice Pulse — Account deletion request</span>
+        </li>
+        <li>
+          In the message, include:
+          <ul>
+            <li>The phone number you used to sign in to Invoice Pulse (if applicable);</li>
+            <li>Any other detail that helps us locate your account (for example, business name on your profile);</li>
+            <li>Confirmation that you want your account and associated personal data deleted.</li>
+          </ul>
+        </li>
+      </ol>
+
+      <h2>What we will do</h2>
+      <p>
+        We will verify the request as appropriate (for example, by replying from the same email thread or asking for
+        reasonable proof that you control the account). After verification, we will process deletion within a reasonable
+        time—typically within <strong>30 days</strong>, unless a longer period is required by law or technical constraint.
+        We will confirm by email when deletion is complete or explain any limitation.
+      </p>
+
+      <h2>Before you delete</h2>
+      <ul>
+        <li>Export or save any invoices or data you need—deleted data may not be recoverable.</li>
+        <li>Sign out of the App on your devices after deletion if you still have access.</li>
+      </ul>
+
+      <h2>Related information</h2>
+      <p>
+        For how we handle personal data in general, read our <a href="privacy.html">Privacy Policy</a>.
+      </p>
+    </article>
+  </main>
+
+  <p class="legal-footer-note"><a href="index.html">← Back to home</a> · <a href="privacy.html">Privacy policy</a></p>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-logo">Invoice <span>Pulse</span></div>
+      <span style="font-size:0.82rem;">© <span id="y"></span> Invoice Pulse</span>
+      <div class="footer-links">
+        <a href="mailto:info@aurexdigital.in">info@aurexdigital.in</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="delete-account.html">Delete account</a>
+        <a href="index.html">Home</a>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<script>
+  document.getElementById("y").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
